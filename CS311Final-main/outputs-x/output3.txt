@@ -1,0 +1,28 @@
+XML VALIDATION
+
+--- XML Validation (PDA Simulation) ---
+
+Read start-tag <note>
+Stack: [ note ]
+
+Read start-tag <to>
+Stack: [ note to ]
+
+Read end-tag </to>
+Matched </to>
+Stack: [ note ]
+
+Read start-tag <body>
+Stack: [ note body ]
+
+Read end-tag </body>
+Matched </body>
+Stack: [ note ]
+
+Read end-tag </note>
+Matched </note>
+Stack: [ ]
+
+XML structure is ACCEPTING.
+
+XML IS ACCEPTING

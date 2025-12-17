@@ -1,0 +1,51 @@
+REGULAR GRAMMAR
+
+S0 -> AS1
+S1 -> $S2
+S2 -> GS3
+S3 -> $S4
+S4 -> TS5
+S5 -> $S6
+S6 -> CS7
+S7 -> $
+
+TRANSITIONS
+
+Start State: S0
+Final State: S7
+(S0, A) -> { S1 }
+(S1, $) -> { S2 }
+(S2, G) -> { S3 }
+(S3, $) -> { S4 }
+(S4, T) -> { S5 }
+(S5, $) -> { S6 }
+(S6, C) -> { S7 }
+Alphabet: A C G T 
+
+APPROXIMATE
+DNA SEARCH
+
+Match at index 0:
+    S0 --A--> S1
+    S1 --$--> S2
+    S2 --G--> S3
+    S3 --$--> S4
+    S4 --?--> S5
+    S5 --$--> S6
+    S6 --C--> S7
+    S7 --> accepting state
+
+Match at index 1:
+    S0 --?--> S1
+    S1 --$--> S2
+    No valid transition for 'A', stopping.
+Match at index 2:
+    S0 --A--> S1
+    S1 --$--> S2
+    S2 --?--> S3
+    S3 --$--> S4
+Match at index 3:
+    S0 --?--> S1
+    S1 --$--> S2
+
+FINAL RESULT: ACCEPTED

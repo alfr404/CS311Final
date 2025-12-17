@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>NFA State Diagram</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+  <script>mermaid.initialize({startOnLoad:true});</script>
+  <style>
+    body { font-family: sans-serif; background: #1e1e1e; color: #f0f0f0; }
+    .mermaid { background: #1e1e1e; }
+  </style>
+</head>
+<body>
+  <h2>State Diagram</h2>
+  <div class="mermaid">
+    graph LR
+    s_0((S0))
+    style s_0 fill:#444,stroke:#fff,stroke-width:2px
+    s_0 -->|"a"| s_1
+    s_1((S1))
+    s_1 -->|"ε"| s_2
+    s_2((S2))
+    s_2 -->|"b"| s_3
+    s_3((S3))
+    style s_3 stroke:#0f0,stroke-width:4px
+  </div>
+</body>
+</html>

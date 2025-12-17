@@ -1,0 +1,31 @@
+REGULAR GRAMMAR
+
+S0 -> $S1
+S0 -> $S2
+S1 -> $
+S2 -> aS3
+S3 -> $S2
+S3 -> $S1
+
+TRANSITIONS
+
+Start State: S0
+Final State: S1
+(S0, $) -> { S1, S2 }
+(S2, a) -> { S3 }
+(S3, $) -> { S2, S1 }
+Alphabet: a 
+
+APPROXIMATE
+DNA SEARCH
+
+Match at index 0:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 1:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+

@@ -1,0 +1,40 @@
+=== XML VALIDATION ===
+
+--- XML Validation (PDA Simulation) ---
+
+Read start-tag <bookstore>
+Stack: [ bookstore ]
+
+Read start-tag <book>
+Stack: [ bookstore book ]
+
+Read start-tag <title>
+Stack: [ bookstore book title ]
+
+Read end-tag </title>
+Matched </title>
+Stack: [ bookstore book ]
+
+Read start-tag <author>
+Stack: [ bookstore book author ]
+
+Read end-tag </author>
+Matched </author>
+Stack: [ bookstore book ]
+
+Read start-tag <chapters>
+Stack: [ bookstore book chapters ]
+
+Read start-tag <chapter/>
+Stack: [ bookstore book chapters chapter/ ]
+
+Read start-tag <chapter/>
+Stack: [ bookstore book chapters chapter/ chapter/ ]
+
+Read start-tag <chapter/>
+Stack: [ bookstore book chapters chapter/ chapter/ chapter/ ]
+
+Read end-tag </chapters>
+Error: expected </chapter/> got </chapters>
+
+XML IS INVALID

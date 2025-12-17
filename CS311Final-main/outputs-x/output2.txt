@@ -1,0 +1,14 @@
+XML VALIDATION
+
+--- XML Validation (PDA Simulation) ---
+
+Read start-tag <note>
+Stack: [ note ]
+
+Read start-tag <to>
+Stack: [ note to ]
+
+Read end-tag </from>
+Error: expected </to> got </from>
+
+XML IS INVALID

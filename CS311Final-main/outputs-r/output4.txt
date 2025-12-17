@@ -1,0 +1,27 @@
+=== REGULAR GRAMMAR ===
+
+S0 -> $S1
+S0 -> $S2
+S1 -> $
+S2 -> aS3
+S3 -> $S2
+S3 -> $S1
+
+=== TRANSITIONS ===
+
+Start State: S0
+Final State: S1
+(S0, $) -> { S1, S2 }
+(S2, a) -> { S3 }
+(S3, $) -> { S2, S1 }
+Alphabet: a 
+
+=== DNA SEARCH ===
+Match starting at index 0 to index 2:
+    S0 --$--> S1
+    S0 --$--> S2
+    S2 --a--> S3
+    S3 --$--> S2
+    S3 --$--> S1
+    S1 --> accepting state
+

@@ -1,0 +1,53 @@
+REGULAR GRAMMAR
+
+S0 -> aS1
+S1 -> $S2
+S2 -> $S3
+S2 -> $S7
+S3 -> $S4
+S3 -> $S10
+S7 -> $S8
+S4 -> bS5
+S10 -> cS11
+S8 -> dS9
+S5 -> $S6
+S11 -> $S6
+S9 -> $
+S6 -> $S3
+S6 -> $S7
+
+TRANSITIONS
+
+Start State: S0
+Final State: S9
+(S0, a) -> { S1 }
+(S1, $) -> { S2 }
+(S2, $) -> { S3, S7 }
+(S3, $) -> { S4, S10 }
+(S7, $) -> { S8 }
+(S4, b) -> { S5 }
+(S10, c) -> { S11 }
+(S8, d) -> { S9 }
+(S5, $) -> { S6 }
+(S11, $) -> { S6 }
+(S6, $) -> { S3, S7 }
+Alphabet: a b c d 
+
+DNA SEARCH
+Match starting at index 0 to index 4:
+    S0 --a--> S1
+    S1 --$--> S2
+    S2 --$--> S3
+    S2 --$--> S7
+    S3 --$--> S4
+    S3 --$--> S10
+    S7 --$--> S8
+    S4 --b--> S5
+    S5 --$--> S6
+    S6 --$--> S3
+    S6 --$--> S7
+    S8 --d--> S9
+    S9 --> accepting state
+
+
+FINAL RESULT: ACCEPTED

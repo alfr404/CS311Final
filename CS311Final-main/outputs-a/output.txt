@@ -1,0 +1,321 @@
+=== REGULAR GRAMMAR ===
+
+S0 -> $S1
+S0 -> $S2
+S1 -> $
+S2 -> aS3
+S3 -> $S2
+S3 -> $S1
+
+=== TRANSITIONS ===
+
+Start State: S0
+Final State: S1
+(S0, $) -> { S1, S2 }
+(S2, a) -> { S3 }
+(S3, $) -> { S2, S1 }
+Alphabet: a 
+
+=== APPROXIMATE ===
+=== DNA SEARCH ===
+
+Match at index 0:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 1:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 2:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 3:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 4:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 5:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 6:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 7:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 8:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 9:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 10:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 11:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 12:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 13:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 14:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 15:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 16:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 17:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 18:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 19:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 20:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 21:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 22:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 23:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 24:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 25:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 26:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 27:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 28:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 29:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 30:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 31:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 32:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 33:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 34:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 35:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 36:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 37:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 38:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 39:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 40:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 41:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 42:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 43:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 44:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 45:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 46:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 47:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 48:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 49:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 50:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 51:
+    S0 --$--> S1
+    No valid transition for 't', stopping.
+    S1 --> accepting state
+
+Match at index 52:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 53:
+    S0 --$--> S1
+    No valid transition for 'a', stopping.
+    S1 --> accepting state
+
+Match at index 54:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 55:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 56:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 57:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+
+Match at index 58:
+    S0 --$--> S1
+    No valid transition for 'c', stopping.
+    S1 --> accepting state
+
+Match at index 59:
+    S0 --$--> S1
+    No valid transition for 'g', stopping.
+    S1 --> accepting state
+

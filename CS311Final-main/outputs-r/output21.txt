@@ -1,0 +1,32 @@
+REGULAR GRAMMAR
+
+S0 -> $S1
+S0 -> $S4
+S1 -> aS2
+S4 -> bS5
+S2 -> $S3
+S5 -> $S3
+S3 -> $
+
+TRANSITIONS
+
+Start State: S0
+Final State: S3
+(S0, $) -> { S1, S4 }
+(S1, a) -> { S2 }
+(S4, b) -> { S5 }
+(S2, $) -> { S3 }
+(S5, $) -> { S3 }
+Alphabet: a b 
+
+TRACE:
+    S0 --$--> S1
+    S0 --$--> S4
+    S1 --a--> S2
+    S2 --$--> S3
+    No valid transition for 'b', stopping.
+    S3 --> accepting state
+
+    (Stopped early at index 1)
+
+FINAL RESULT: REJECTED

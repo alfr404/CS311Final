@@ -1,0 +1,11 @@
+RNA TRACE
+Position 0: A pushed onto stack
+Position 1: A --matches--> U, pop from stack
+Position 2: G pushed onto stack
+Position 3: G --matches--> C, pop from stack
+Position 4: G pushed onto stack
+Position 5: A pushed onto stack
+Position 6: A --matches--> U, pop from stack
+Stack not empty: RNA sequence is REJECTING
+
+FINAL RESULT: REJECTED
